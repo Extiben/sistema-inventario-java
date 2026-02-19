@@ -1,0 +1,877 @@
+{
+  "inventarios": {
+    "flota": [
+      {
+        "atributos": {
+          "marca": "Toyota",
+          "ultimo_servicio": "2025-11-10",
+          "tipo": "Pickup",
+          "estado": "Operativo",
+          "kilometraje": "85432",
+          "vehiculo_id": "V001",
+          "proximo_servicio_km": "90000",
+          "costo_ultimo_servicio": "320.50",
+          "modelo": "Hilux",
+          "anio": "2020",
+          "placa": "ABC-123"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Chevrolet",
+          "ultimo_servicio": "2025-10-02",
+          "tipo": "Sedan",
+          "estado": "Operativo",
+          "kilometraje": "102345",
+          "vehiculo_id": "V002",
+          "proximo_servicio_km": "110000",
+          "costo_ultimo_servicio": "210.00",
+          "modelo": "Onix",
+          "anio": "2019",
+          "placa": "DEF-456"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Nissan",
+          "ultimo_servicio": "2025-12-01",
+          "tipo": "SUV",
+          "estado": "Operativo",
+          "kilometraje": "62300",
+          "vehiculo_id": "V003",
+          "proximo_servicio_km": "70000",
+          "costo_ultimo_servicio": "450.75",
+          "modelo": "X-Trail",
+          "anio": "2021",
+          "placa": "GHI-789"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Hyundai",
+          "ultimo_servicio": "2025-09-15",
+          "tipo": "Van",
+          "estado": "En mantenimiento",
+          "kilometraje": "134210",
+          "vehiculo_id": "V004",
+          "proximo_servicio_km": "140000",
+          "costo_ultimo_servicio": "380.20",
+          "modelo": "H1",
+          "anio": "2018",
+          "placa": "JKL-321"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Ford",
+          "ultimo_servicio": "2025-12-20",
+          "tipo": "Pickup",
+          "estado": "Operativo",
+          "kilometraje": "41200",
+          "vehiculo_id": "V005",
+          "proximo_servicio_km": "50000",
+          "costo_ultimo_servicio": "295.00",
+          "modelo": "Ranger",
+          "anio": "2022",
+          "placa": "MNO-654"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Kia",
+          "ultimo_servicio": "2025-08-05",
+          "tipo": "Sedan",
+          "estado": "Operativo",
+          "kilometraje": "158900",
+          "vehiculo_id": "V006",
+          "proximo_servicio_km": "165000",
+          "costo_ultimo_servicio": "180.90",
+          "modelo": "Rio",
+          "anio": "2017",
+          "placa": "PQR-987"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Mazda",
+          "ultimo_servicio": "2025-11-18",
+          "tipo": "SUV",
+          "estado": "Operativo",
+          "kilometraje": "74320",
+          "vehiculo_id": "V007",
+          "proximo_servicio_km": "80000",
+          "costo_ultimo_servicio": "410.30",
+          "modelo": "CX-5",
+          "anio": "2020",
+          "placa": "STU-159"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Isuzu",
+          "ultimo_servicio": "2025-07-25",
+          "tipo": "Camion",
+          "estado": "Fuera de servicio",
+          "kilometraje": "198450",
+          "vehiculo_id": "V008",
+          "proximo_servicio_km": "205000",
+          "costo_ultimo_servicio": "620.00",
+          "modelo": "NPR",
+          "anio": "2016",
+          "placa": "VWX-753"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Mitsubishi",
+          "ultimo_servicio": "2026-01-10",
+          "tipo": "Pickup",
+          "estado": "Operativo",
+          "kilometraje": "22100",
+          "vehiculo_id": "V009",
+          "proximo_servicio_km": "30000",
+          "costo_ultimo_servicio": "250.00",
+          "modelo": "L200",
+          "anio": "2023",
+          "placa": "YZA-852"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Toyota",
+          "ultimo_servicio": "2025-10-28",
+          "tipo": "Sedan",
+          "estado": "Operativo",
+          "kilometraje": "99300",
+          "vehiculo_id": "V010",
+          "proximo_servicio_km": "105000",
+          "costo_ultimo_servicio": "230.40",
+          "modelo": "Corolla",
+          "anio": "2019",
+          "placa": "BCD-147"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Renault",
+          "ultimo_servicio": "2025-12-12",
+          "tipo": "SUV",
+          "estado": "Operativo",
+          "kilometraje": "53400",
+          "vehiculo_id": "V011",
+          "proximo_servicio_km": "60000",
+          "costo_ultimo_servicio": "360.00",
+          "modelo": "Duster",
+          "anio": "2021",
+          "placa": "EFG-258"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Mercedes",
+          "ultimo_servicio": "2025-09-01",
+          "tipo": "Van",
+          "estado": "En mantenimiento",
+          "kilometraje": "176200",
+          "vehiculo_id": "V012",
+          "proximo_servicio_km": "185000",
+          "costo_ultimo_servicio": "710.50",
+          "modelo": " Sprinter",
+          "anio": "2018",
+          "placa": "HIJ-369"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Hino",
+          "ultimo_servicio": "2025-06-30",
+          "tipo": "Camion",
+          "estado": "Operativo",
+          "kilometraje": "245900",
+          "vehiculo_id": "V013",
+          "proximo_servicio_km": "255000",
+          "costo_ultimo_servicio": "880.00",
+          "modelo": "300",
+          "anio": "2015",
+          "placa": "KLM-741"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Volkswagen",
+          "ultimo_servicio": "2025-11-22",
+          "tipo": "Pickup",
+          "estado": "Operativo",
+          "kilometraje": "80210",
+          "vehiculo_id": "V014",
+          "proximo_servicio_km": "85000",
+          "costo_ultimo_servicio": "390.75",
+          "modelo": "Amarok",
+          "anio": "2020",
+          "placa": "NOP-852"
+        }
+      },
+      {
+        "atributos": {
+          "marca": "Hyundai",
+          "ultimo_servicio": "2026-01-05",
+          "tipo": "SUV",
+          "estado": "Operativo",
+          "kilometraje": "30500",
+          "vehiculo_id": "V015",
+          "proximo_servicio_km": "40000",
+          "costo_ultimo_servicio": "275.00",
+          "modelo": "Tucson",
+          "anio": "2022",
+          "placa": "QRS-963"
+        }
+      }
+    ],
+    "ropa diseñador": [
+      {
+        "atributos": {
+          "precio": "980.00",
+          "id": "12",
+          "nombre": "Chrome Hearts Dagger Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "4200.00",
+          "id": "13",
+          "nombre": "Chrome Hearts Leather Jacket"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "320.00",
+          "id": "14",
+          "nombre": "Chrome Hearts Trucker Cap"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "750.00",
+          "id": "15",
+          "nombre": "Chrome Hearts Cemetery Ring"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "95.00",
+          "id": "16",
+          "nombre": "Ecko Unltd Rhino Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "45.00",
+          "id": "17",
+          "nombre": "Ecko Street Graphic Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "110.00",
+          "id": "18",
+          "nombre": "Ecko Baggy Denim"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "180.00",
+          "id": "19",
+          "nombre": "Ecko Varsity Jacket"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "65.00",
+          "id": "20",
+          "nombre": "Ecko Cargo Shorts"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "240.00",
+          "id": "21",
+          "nombre": "Ksubi Chitch Denim"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "195.00",
+          "id": "22",
+          "nombre": "Ksubi Oversized Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "160.00",
+          "id": "23",
+          "nombre": "Ksubi Distressed Shorts"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "120.00",
+          "id": "24",
+          "nombre": "Ksubi Printed Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "380.00",
+          "id": "25",
+          "nombre": "Ksubi Washed Jacket"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1200.00",
+          "id": "26",
+          "nombre": "Amiri MX1 Jeans"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1350.00",
+          "id": "27",
+          "nombre": "Amiri Bandana Patch Jeans"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "390.00",
+          "id": "28",
+          "nombre": "Amiri Core Logo Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "920.00",
+          "id": "29",
+          "nombre": "Amiri Shotgun Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "3200.00",
+          "id": "30",
+          "nombre": "Amiri Leather Biker Jacket"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "670.00",
+          "id": "31",
+          "nombre": "Maison Margiela Replica Sneakers"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "820.00",
+          "id": "32",
+          "nombre": "Margiela Deconstructed Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "310.00",
+          "id": "33",
+          "nombre": "Margiela Tab Logo Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "950.00",
+          "id": "34",
+          "nombre": "Margiela Wide Leg Trousers"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1800.00",
+          "id": "35",
+          "nombre": "Margiela Structured Blazer"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "210.00",
+          "id": "36",
+          "nombre": "Vivienne Westwood Orb Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "650.00",
+          "id": "37",
+          "nombre": "Vivienne Westwood Corset Top"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "430.00",
+          "id": "38",
+          "nombre": "Vivienne Westwood Logo Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1400.00",
+          "id": "39",
+          "nombre": "Vivienne Westwood Tailored Coat"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "520.00",
+          "id": "40",
+          "nombre": "Vivienne Westwood Plaid Skirt"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "350.00",
+          "id": "41",
+          "nombre": "Evisu Painted Denim Black"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "150.00",
+          "id": "42",
+          "nombre": "Evisu Heritage Tee Red"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "230.00",
+          "id": "43",
+          "nombre": "Evisu Multi Logo Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "410.00",
+          "id": "44",
+          "nombre": "Evisu Raw Selvedge Jeans"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "520.00",
+          "id": "45",
+          "nombre": "Evisu Tokyo Varsity"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1100.00",
+          "id": "46",
+          "nombre": "Louis Vuitton Silk Shirt"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1500.00",
+          "id": "47",
+          "nombre": "Louis Vuitton Cargo Pants"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "980.00",
+          "id": "48",
+          "nombre": "Louis Vuitton Monogram Shorts"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1450.00",
+          "id": "49",
+          "nombre": "Louis Vuitton Leather Sneakers"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1750.00",
+          "id": "50",
+          "nombre": "Louis Vuitton Knit Sweater"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "480.00",
+          "id": "51",
+          "nombre": "Chrome Hearts Horseshoe Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1050.00",
+          "id": "52",
+          "nombre": "Chrome Hearts Zip Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "890.00",
+          "id": "53",
+          "nombre": "Chrome Hearts Silver Pendant"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "3800.00",
+          "id": "54",
+          "nombre": "Chrome Hearts Leather Pants"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1500.00",
+          "id": "55",
+          "nombre": "Chrome Hearts Patch Jeans"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "120.00",
+          "id": "56",
+          "nombre": "Ecko Vintage Track Jacket"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "90.00",
+          "id": "57",
+          "nombre": "Ecko Oversized Hoodie Black"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "40.00",
+          "id": "58",
+          "nombre": "Ecko Classic Logo Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "130.00",
+          "id": "59",
+          "nombre": "Ecko Utility Vest"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "115.00",
+          "id": "60",
+          "nombre": "Ecko Relaxed Denim Blue"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "260.00",
+          "id": "61",
+          "nombre": "Ksubi Van Winkle Denim"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "170.00",
+          "id": "62",
+          "nombre": "Ksubi Street Flannel"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "145.00",
+          "id": "63",
+          "nombre": "Ksubi Raw Hem Shorts"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "210.00",
+          "id": "64",
+          "nombre": "Ksubi Logo Hoodie Grey"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "390.00",
+          "id": "65",
+          "nombre": "Ksubi Trucker Jacket"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "560.00",
+          "id": "66",
+          "nombre": "Amiri Skeleton Top"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "820.00",
+          "id": "67",
+          "nombre": "Amiri Palm Print Shirt"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "690.00",
+          "id": "68",
+          "nombre": "Amiri Destroyed Shorts"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "320.00",
+          "id": "69",
+          "nombre": "Amiri Logo Cap"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "990.00",
+          "id": "70",
+          "nombre": "Amiri Embroidered Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1250.00",
+          "id": "71",
+          "nombre": "Margiela Split Toe Boots"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "870.00",
+          "id": "72",
+          "nombre": "Margiela Numeric Logo Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "290.00",
+          "id": "73",
+          "nombre": "Margiela Graphic Tee White"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "780.00",
+          "id": "74",
+          "nombre": "Margiela Denim Overshirt"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "2100.00",
+          "id": "75",
+          "nombre": "Margiela Wool Coat"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "450.00",
+          "id": "76",
+          "nombre": "Vivienne Westwood Orb Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "920.00",
+          "id": "77",
+          "nombre": "Vivienne Westwood Cropped Jacket"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "240.00",
+          "id": "78",
+          "nombre": "Vivienne Westwood Printed Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1600.00",
+          "id": "79",
+          "nombre": "Vivienne Westwood Leather Bag"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "720.00",
+          "id": "80",
+          "nombre": "Vivienne Westwood Oversized Knit"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "260.00",
+          "id": "81",
+          "nombre": "Evisu Street Art Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "180.00",
+          "id": "82",
+          "nombre": "Evisu Logo Shorts"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "200.00",
+          "id": "83",
+          "nombre": "Evisu Printed Joggers"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "275.00",
+          "id": "84",
+          "nombre": "Evisu Retro Track Top"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "110.00",
+          "id": "85",
+          "nombre": "Evisu Seagull Cap"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "540.00",
+          "id": "86",
+          "nombre": "Louis Vuitton Damier Wallet"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "2800.00",
+          "id": "87",
+          "nombre": "Louis Vuitton Monogram Backpack"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "3500.00",
+          "id": "88",
+          "nombre": "Louis Vuitton Leather Jacket Brown"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1400.00",
+          "id": "89",
+          "nombre": "Louis Vuitton Sport Zip Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "720.00",
+          "id": "90",
+          "nombre": "Louis Vuitton Cotton Tee Black"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "510.00",
+          "id": "91",
+          "nombre": "Chrome Hearts Gothic Tee"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "650.00",
+          "id": "92",
+          "nombre": "Chrome Hearts Mesh Shorts"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "980.00",
+          "id": "93",
+          "nombre": "Chrome Hearts Leather Gloves"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1450.00",
+          "id": "94",
+          "nombre": "Chrome Hearts Denim Vest"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "1100.00",
+          "id": "95",
+          "nombre": "Chrome Hearts Logo Hoodie White"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "105.00",
+          "id": "96",
+          "nombre": "Ecko Signature Hoodie"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "85.00",
+          "id": "97",
+          "nombre": "Ecko Street Joggers"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "35.00",
+          "id": "98",
+          "nombre": "Ecko Classic Cap"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "140.00",
+          "id": "99",
+          "nombre": "Ecko Logo Windbreaker"
+        }
+      },
+      {
+        "atributos": {
+          "precio": "55.00",
+          "id": "100",
+          "nombre": "Ecko Urban Graphic Tee"
+        }
+      }
+    ]
+  },
+  "columnasPorInventario": {
+    "flota": [
+      "vehiculo_id",
+      "placa",
+      "tipo",
+      "marca",
+      "modelo",
+      "anio",
+      "kilometraje",
+      "ultimo_servicio",
+      "proximo_servicio_km",
+      "costo_ultimo_servicio",
+      "estado"
+    ],
+    "ropa diseñador": [
+      "id",
+      "nombre",
+      "precio"
+    ]
+  },
+  "inventarioActivo": "ropa diseñador"
+}
